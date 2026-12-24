@@ -1,7 +1,8 @@
 """Write the shiba barista entry image to /output/entry.png.
 
-The artwork ships beside this program as entry.jpg (1024x1024 JPEG);
-the gate accepts JPEG content at the entry.png path.
+The artwork ships beside this program as entry.jpg (1024x1024 JPEG,
+close-up shiba holding a big latte-art cup); the gate accepts JPEG
+content at the entry.png path.
 """
 
 import os
